@@ -1,0 +1,38 @@
+{
+  "name": "sathyavani-portfolio",
+  "homepage": "https://sathyavaniv.github.io/My-Portfolio/",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@emailjs/browser": "latest",
+    "@vitejs/plugin-react": "latest",
+    "framer-motion": "latest",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "latest",
+    "react-router-dom": "latest",
+    "swiper": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@tailwindcss/vite": "latest",
+    "autoprefixer": "latest",
+    "eslint": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "gh-pages": "^6.3.0",
+    "globals": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "profile": {
+    "name": "Sathyavani V",
+    "role": "Prime Metal Traders",
+    "location": "Chennai, India",
+    "summary": "We’re a team of problem solvers powered by family values on a mission to make the aluminum industry  work for everyone. We buy, sell, trade, and process metals and alloys across more than twenty-eight countries.",
+    "email": "sathyavani@example.com"
+  },
+  "services": [
+    { "title": "Supply Chain Management", "description": "Reliable Supply Chain Strategies for Global Operations." },
+    { "title": "Risk management", "description": "Proactive Risk Management with Industry-Leading Financial Instruments." },
+    { "title": "Recycling", "description": "We are dedicated to advancing sustainability and enhancing your business with tailored recycling solutions. From comprehensive scrap handling to efficient roll-off services, we offer reliable, customer-first support that makes managing your recycling needs simple and effective.." }
+  ],
+  "skills": ["React", "JavaScript", "ES6", "Redux", "Tailwind CSS", "HTML5", "CSS3", "AEM", "EDS", "REST API", "Git", "Azure", "Micro Frontends"],
+  "metrics": [
+    { "value": "10+", "label": "Years Experience" },
+    { "value": "20+", "label": "Enterprise Deliverables" },
+    { "value": "5+", "label": "Business Domains" },
+    { "value": "100%", "label": "User-Centric Focus" }
+  ],
+  "projects": [
+    {
+      "title": "Banking Customer Dashboard",
+      "domain": "Banking",
+      "tech": ["React", "AEM", "JavaScript"],
+      "description": "Built account dashboard modules, service pages and reusable UI components for a customer-facing banking platform."
+    },
+    {
+      "title": "Financial Services UI Platform",
+      "domain": "Finance",
+      "tech": ["React", "Tailwind CSS", "REST API"],
+      "description": "Created responsive frontend modules with clean API integration, reusable layouts and accessibility-focused UI patterns."
+    },
+    {
+      "title": "Micro Frontend Portfolio Shell",
+      "domain": "Architecture",
+      "tech": ["React", "Module Federation", "Vite"],
+      "description": "Designed a scalable shell concept for independent frontend modules and enterprise-ready component ownership."
+    }
+  ],
+  "experience": [
+    { "role": "UI Lead", "Project": "Rabobank / DLL Project", "period": "Current", "description": "Led UI modules, reusable components and frontend integration for finance workflows." },
+    { "role": "Senior Associate", "Project": "US Bancorp Project", "period": "Mar 2026 - July 2026", "description": "Worked on banking pages, dashboard UI and secure frontend implementation." },
+    { "role": "Frontend Developer", "Project": "ITMktg_CogDotComEDS&PCB", "period": "Feb 2024 - Feb 2026", "description": "Led migration from AEM Cloud to EDS, authoring converter scripts and reusable components.Frontend development, UI leadership, React architecture and enterprise delivery." },
+    { "role": "Associate", "Project": "I2O-2019-AEM6.3Upgrade-C ", "period": "Mar 2022 - Jan 2024", "description": "Migrated legacy JEET projects to Foundation framework.• Supported BAU and enhancements in AEM Cloud with Java backend. Delivered responsive UI solutions for enterprise applications." }
+  ],
+  "testimonials": [
+    { "quote": "Strong ownership in frontend delivery with attention to quality and maintainability.", "author": "Project Lead" },
+    { "quote": "Reliable contributor for React UI modules and enterprise application development.", "author": "Delivery Manager" },
+    { "quote": "Good understanding of secure UI patterns and reusable component design.", "author": "Technical Reviewer" }
+  ]
+}
