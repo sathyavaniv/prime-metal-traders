@@ -24,7 +24,6 @@ const HeroSection = ({ profile }) => (
         <h1 className="text-5xl font-extrabold leading-tight md:text-7xl">Supply chain management solutions for your most pressing challenges.</h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">{profile?.summary}</p>
         <div className="mt-8 flex flex-wrap gap-4">
-          <Button href="#projects">View Projects</Button>
           <Button href="#contact" variant="secondary">Contact Us</Button>
         </div>
       </motion.div>
